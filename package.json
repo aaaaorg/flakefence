@@ -1,0 +1,45 @@
+{
+  "name": "@aaaaorg/flakefence",
+  "version": "0.1.0",
+  "description": "Detect and rank flaky tests from JUnit XML reports",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "flakefence": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test dist/test.js",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "flaky",
+    "tests",
+    "junit",
+    "xml",
+    "ci",
+    "test-quality",
+    "developer-tools"
+  ],
+  "author": "kostadin <kostadin@aaaaorg>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aaaaorg/flakefence"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "typescript": "^5.7.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}
